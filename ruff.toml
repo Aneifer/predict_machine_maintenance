@@ -1,0 +1,7 @@
+line-length = 100
+
+[lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[lint.isort]
+known-first-party = ["data_loader", "data_preprocessing", "monitor", "train_model"]
