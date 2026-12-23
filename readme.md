@@ -36,7 +36,7 @@ The [AI4I 2020 Predictive Maintenance Dataset](https://doi.org/10.24432/C5HS5C) 
 | Model | 56 of 68 | 3 |
 | The three known rules | 57 of 68 | 0 |
 
-- The model learned the rules for heat, power and overstrain from the data without knowing them: it found 57 of the 58 failures of these types.
+- The model learned the rules from the data without knowing them. It found 29 of 29 heat failures, 12 of 13 power failures and 16 of 16 overstrain failures. Some machines have two of them at once.
 - It does not beat the rules. Where the limits are known, simple rules are the better choice. A model is useful where nobody knows them.
 - Neither can predict tool wear failures (1 of 10 found) and random failures. In this dataset, their exact time is random.
 - With other splits of the data, the model finds between 65 and 88 % of the failures.
