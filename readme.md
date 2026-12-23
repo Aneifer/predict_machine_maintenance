@@ -26,3 +26,23 @@ Rate your own measurements with `python src/monitor.py measurements.csv`. The fi
 ## Data
 
 The [AI4I 2020 Predictive Maintenance Dataset](https://doi.org/10.24432/C5HS5C) (UCI Machine Learning Repository, CC BY 4.0) contains 10,000 simulated measurements, 339 of them with a failure. The data are artificial: three of the five failure types follow fixed rules.
+
+## Result
+
+2,000 measurements were kept out of the training, 68 of them with a failure.
+
+| | Failures found | False alarms |
+|---|---|---|
+| Model | 56 of 68 | 3 |
+| The three known rules | 57 of 68 | 0 |
+
+- The model learned the rules for heat, power and overstrain from the data without knowing them: it found 57 of the 58 failures of these types.
+- It does not beat the rules. Where the limits are known, simple rules are the better choice. A model is useful where nobody knows them.
+- Neither can predict tool wear failures (1 of 10 found) and random failures. In this dataset, their exact time is random.
+- With other splits of the data, the model finds between 65 and 88 % of the failures.
+
+All values are in [reports/metrics.json](reports/metrics.json).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
