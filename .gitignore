@@ -52,3 +52,6 @@ pip-delete-this-directory.txt
 
 # Windows files
 Thumbs.db
+
+# Trained models can be recreated at any time
+models/
