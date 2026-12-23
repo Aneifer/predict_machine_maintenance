@@ -2,8 +2,6 @@
 
 A model that warns before a machine fails, based on temperature, speed, torque and tool wear.
 
-Updated: December 2026
-
 ## Start
 
 You need Python 3.12 or newer.
